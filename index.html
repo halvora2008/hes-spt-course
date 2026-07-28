@@ -171,6 +171,18 @@
       text-transform:uppercase;
     }
     .contact-list{display:grid;gap:12px;align-content:start;font-size:18px}
+    .contact-form{display:grid;gap:14px;max-width:420px;margin-top:26px}
+    .contact-form input,.contact-form textarea{
+      width:100%;
+      padding:12px 14px;
+      border:1px solid var(--line);
+      border-radius:6px;
+      font-family:inherit;
+      font-size:15px;
+      color:var(--text);
+    }
+    .contact-form textarea{resize:vertical}
+    .contact-form button{justify-self:start;border:none;cursor:pointer}
     .label{
       display:block;
       font-size:12px;
@@ -230,7 +242,9 @@
       <h2 class="title">Explore the <span>HES Course Library</span></h2>
       <p class="copy">The HES course library provides a structured foundation in hydraulic safety, equipment awareness and basic hydraulic working practices.</p>
       <div class="course-frame">
-        <img src="images/hes-course-library.png" alt="HES course library">
+        <a href="images/hes-course-library.png" target="_blank" rel="noopener">
+          <img src="images/hes-course-library.png" alt="HES course library">
+        </a>
       </div>
     </div>
   </section>
@@ -280,6 +294,23 @@
           <div class="eyebrow">Contact sales</div>
           <h2>Talk to SPT Premium Tools</h2>
           <p class="copy" style="text-align:left;margin:0;max-width:620px">Contact SPT Premium Tools for information about HES courses, company access or a demonstration.</p>
+          <form class="contact-form" action="https://formsubmit.co/info@sptools.no" method="POST">
+            <input type="hidden" name="_subject" value="New HES Course Enquiry">
+            <input type="hidden" name="_captcha" value="false">
+            <div>
+              <span class="label">Name</span>
+              <input type="text" name="name" required>
+            </div>
+            <div>
+              <span class="label">Email</span>
+              <input type="email" name="email" required>
+            </div>
+            <div>
+              <span class="label">Message</span>
+              <textarea name="message" rows="4" required></textarea>
+            </div>
+            <button type="submit" class="btn">Send Message</button>
+          </form>
         </div>
         <div class="contact-list">
           <div><span class="label">Company</span>SP Tools AS</div>
